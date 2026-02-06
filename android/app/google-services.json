@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "694662837926",
+    "project_id": "android-vc--app",
+    "storage_bucket": "android-vc--app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:694662837926:android:552107881120817affe667",
+        "android_client_info": {
+          "package_name": "com.vcapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSk0KgjUnkaSpocuqCaZoa5KwdcPDe62Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
